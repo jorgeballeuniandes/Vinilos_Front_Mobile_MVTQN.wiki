@@ -4,7 +4,7 @@
 
 ### Inception
 
-* [backlog](Backlog)
+* [Backlog](Backlog)
 
 ### Sprint 1
 
