@@ -1,13 +1,13 @@
 ### Contenido
 
-###Confirmación de Equipo 
+### Confirmación de Equipo 
 
-###Inception
+### Inception
 
 * [backlog]
 
-###Sprint 1
+### Sprint 1
 
-###Sprint 2
+### Sprint 2
 
-###Sprint 3 
+### Sprint 3 
