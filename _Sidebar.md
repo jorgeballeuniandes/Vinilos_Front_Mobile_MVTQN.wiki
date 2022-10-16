@@ -1,6 +1,8 @@
 ### Contenido
 
-### Confirmación de Equipo 
+### Datos de Equipo
+
+* [Integrantes y contrato de trabajo ](integrantes)
 
 ### Inception
 
