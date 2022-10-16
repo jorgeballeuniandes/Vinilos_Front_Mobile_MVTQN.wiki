@@ -11,7 +11,8 @@
 * Todas las comunicaciones se harán vía grupo WhatsApp.
 * El trabajo se repartirá de forma ecuánime y de acuerdo con las habilidades de cada uno de los integrantes.
 * La llegada a las reuniones debe ser puntual, de no poder llegar por un motivo de fuerza mayor se debe avisar lo antes posible, preferiblemente el día anterior.
-* Las entregas de trabajo deben hacerse puntualmente según el cronograma acordado.El equipo debe estar dispuesto a apoyar a cualquiera de * los integrantes que tenga algún bloqueo en sus tareas.
+* Las entregas de trabajo deben hacerse puntualmente según el cronograma acordado.
+* El equipo debe estar dispuesto a apoyar a cualquiera de los integrantes que tenga algún bloqueo en sus tareas.
 
 ## Metodología
 * 	Se utilizará metodología de trabajo SCRUM.
