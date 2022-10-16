@@ -3,6 +3,7 @@
 ### Datos de Equipo
 
 * [Integrantes y contrato de trabajo ](integrantes)
+* [Flujo de trabajo](Gtiflow)
 
 ### Inception
 
