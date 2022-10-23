@@ -1,6 +1,6 @@
 ### Backlog
 
-Prioridad|ID|Nombre HU | Descripción | Detalle/Mockup | Desarrollo | PHU | Sprint |
+|Prioridad|ID|Nombre HU | Descripción | Detalle/Mockup | Desarrollo | PHU | Sprint |
 |--------|---|---------|------------|------|------|
 | 1 | HU03 | Consultar el listado  de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan |Jose| - |  5 | 1 |
 | 2 | HU05 |  Consultar listado de coleccionistas |Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese|Afiffe| - | 5 | 1 |
