@@ -6,4 +6,4 @@ Se realiza acta de reunión puede ser consultada haciendo clic [aquí](https://d
 
 ### Semana 2 
 
-Se realiza acta de reunión puede ser consultada haciendo clic aquí 
+Se realiza video de reunión puede ser consultado haciendo clic [aquí](https://drive.google.com/file/d/1aN-lYh5VgSGLm6oQBr0FZAtERaR6D6Al/view?usp=sharing)
