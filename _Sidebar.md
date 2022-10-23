@@ -9,7 +9,7 @@
 
 * [Backlog](Backlog)
 
-* [weekly](weekly0)
+* [weekly](weekly)
 
 ### Sprint 1
 
