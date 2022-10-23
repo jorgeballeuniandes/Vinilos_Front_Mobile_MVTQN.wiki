@@ -2,7 +2,7 @@
 
 |Prioridad|ID|Nombre HU | Descripción | Detalle/Mockup | Desarrollo | PHU | Sprint |
 |--------|---|---------|------------|------|------|------|------|
-| 1 | HU03 | Consultar el listado  de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan |Jose| Jose / Jorge |  5 | 1 |
+| 1 | [HU03](https://github.com/jorgeballeuniandes/Vinilos_Front_Mobile_MVTQN/issues/3)| Consultar el listado  de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan |Jose| Jose / Jorge |  5 | 1 |
 | 2 | HU05 |  Consultar listado de coleccionistas |Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese|Afiffe| Afiffe / Edward | 5 | 1 |
 | 3 | HU07 | crear un álbum | Como coleccionista quiero agregar un álbum al listado|Jorge| - | 8 | 2 |
 | 4 | HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes |Jose| - | 5 | 2 |
