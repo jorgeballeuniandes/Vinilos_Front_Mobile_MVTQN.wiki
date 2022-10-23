@@ -5,6 +5,7 @@
 |Jose Manuel Vega| jm.vegaa1@uniandes.edu.co|
 |Jorge Ballesteros |j.ballesterosv@uniandes.edu.co|
 |Affife Retamozo| a.retamozo@uniandes.edu.co|
+| Edward Sandoval Hernández | e.sandovalh@uniandes.edu.co|
 
 ## Acuerdos
 
