@@ -11,7 +11,7 @@
 
 * [weekly](weekly)
 
-* [Retrospectiva-Inception](Retrospectiva-Inception)
+* [Retrospectiva Inception](Retrospectiva-Inception)
 
 ### Sprint 1
 
