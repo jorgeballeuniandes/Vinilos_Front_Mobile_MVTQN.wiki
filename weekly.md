@@ -1,16 +1,19 @@
-### weekly 
+# weekly 
 
-###Inception 
+## Inception 
 
-## Semana 1 
+#### Semana 1 
 
 Se realiza acta de reunión puede ser consultada haciendo clic [aquí](https://docs.google.com/document/d/1U5nPFtzxto7VkwqWU_tQjzVOd9fDE9oT/edit?usp=sharing&ouid=106215805235578710930&rtpof=true&sd=true) 
 
-## Semana 2 
+#### Semana 2 
 
 Se realiza video de reunión puede ser consultado haciendo clic [aquí](https://drive.google.com/file/d/1aN-lYh5VgSGLm6oQBr0FZAtERaR6D6Al/view?usp=sharing)
 
-### Sprint 1
+## Sprint 1
+
+#### Semana 1 
+
 
 Se realiza acta de reunión puede ser consultada haciendo clic [aquí](https://docs.google.com/document/d/1vGZzc7di4sLvk0hDqQc8v2yz2ru6cF4F/edit?usp=sharing&ouid=106215805235578710930&rtpof=true&sd=true)
 
