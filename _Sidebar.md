@@ -15,9 +15,11 @@
 * [diseño de UX/UI](https://www.figma.com/proto/zhGo7uOs6cqB8LMZMjtbZ7/Vinilos_Mobile_MVTQN?node-id=25%3A74&scaling=scale-down&page-id=0%3A1&starting-point-node-id=25%3A74)
 
 ### Sprint 1
-[weekly](weekly)
+* [weekly](weekly)
 
-[Diseño-Arquitectónico-del-Sistema](Diseño-Arquitectónico-del-Sistema)
+* [Diseño-Arquitectónico-del-Sistema](Diseño-Arquitectónico-del-Sistema)
+
+* [Estrategia-de-Pruebas](Estrategia-de-Pruebas)
 
 ### Sprint 2
 
