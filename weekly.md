@@ -14,6 +14,8 @@ Se realiza video de reunión puede ser consultado haciendo clic [aquí](https://
 
 #### Semana 3 
 
+Se realiza acta de reunión puede ser consultada haciendo clic
+
 #### Semana 4 
 
 
