@@ -5,4 +5,4 @@ La estrategia de prueba puede ser consultada en el siguiente link:
 
 El resultado de la estrategia de prueba puede y mas detalles puede ser consultados en el siguiente link:
 
-[clic aqui](https://docs.google.com/spreadsheets/d/1Kv8pt1glL5e4rNeq6YwmeBNv0Dbmq5lA/edit?usp=sharing&ouid=107279771306463605777&rtpof=true&sd=true)
+[clic aqui](https://docs.google.com/spreadsheets/d/1Kv8pt1glL5e4rNeq6YwmeBNv0Dbmq5lA/edit#gid=2035351103)
