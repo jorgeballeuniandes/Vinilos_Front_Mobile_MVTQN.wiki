@@ -1,10 +1,10 @@
 
 La estrategia de prueba puede ser consultada en el siguiente link:
 
-[clic aqui](https://docs.google.com/document/d/10bR433xvwDvK6XjRML_np_eXSDu-uD9Z5SEk4rTqaUY/edit?usp=sharing)
+[Clic aqui](https://docs.google.com/document/d/10bR433xvwDvK6XjRML_np_eXSDu-uD9Z5SEk4rTqaUY/edit?usp=sharing)
 
 El resultado de la estrategia de prueba puede y mas detalles puede ser consultados en los siguientes links:
 * Excel
-[clic aqui](https://docs.google.com/spreadsheets/d/1Kv8pt1glL5e4rNeq6YwmeBNv0Dbmq5lA/edit#gid=2035351103)
+[Clic aqui](https://docs.google.com/spreadsheets/d/1Kv8pt1glL5e4rNeq6YwmeBNv0Dbmq5lA/edit#gid=2035351103)
 
 * Documento
