@@ -1,7 +1,7 @@
 ### Backlog
 
-|Prioridad|ID|Nombre HU | Descripción | Detalle/Mockup | Desarrollo | PHU | Sprint |
-|--------|---|---------|------------|------|------|------|------|
+|Prioridad|ID|Nombre HU | Descripción | Detalle/Mockup | Desarrollo | PHU | Sprint | Estado |
+|--------|---|---------|------------|------|------|------|------|------|
 | 1 | [HU03](https://github.com/jorgeballeuniandes/Vinilos_Front_Mobile_MVTQN/issues/3)| Consultar el listado  de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan |Jose| Jose / Jorge |  5 | [1](https://github.com/jorgeballeuniandes/Vinilos_Front_Mobile_MVTQN/milestone/1) |
 | 2 | [HU05](https://github.com/jorgeballeuniandes/Vinilos_Front_Mobile_MVTQN/issues/5) |  Consultar listado de coleccionistas |Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese|Edward| Afiffe / Edward | 5 | [1](https://github.com/jorgeballeuniandes/Vinilos_Front_Mobile_MVTQN/milestone/1) |
 | 3 | [HU07](https://github.com/jorgeballeuniandes/Vinilos_Front_Mobile_MVTQN/issues/7) | crear un álbum | Como coleccionista quiero agregar un álbum al listado|Jorge| Afiffe / Jorge | 8 | [2](https://github.com/jorgeballeuniandes/Vinilos_Front_Mobile_MVTQN/milestone/2) |
