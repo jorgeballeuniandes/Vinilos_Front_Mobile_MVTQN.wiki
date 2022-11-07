@@ -21,6 +21,8 @@
 
 * [Estrategia-de-Pruebas](Estrategia-de-Pruebas)
 
+* [Resultado de Pruebas](Resultado-de-Pruebas)
+
 ### Sprint 2
 
 ### Sprint 3 
