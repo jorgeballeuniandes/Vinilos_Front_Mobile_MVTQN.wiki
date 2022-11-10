@@ -21,3 +21,14 @@ Se realiza acta de reunión puede ser consultada haciendo clic [aquí](https://d
 
 Se realiza acta de reunión puede ser consultada haciendo clic [aquí](https://drive.google.com/file/d/1U9XcOu-mBoi04jFDkzKjYu7p611QsLdi/view?usp=share_link) 
 
+
+## Sprint 2
+
+#### Semana 5
+
+Se realiza acta de reunión puede ser consultada haciendo clic [aquí]()
+
+#### Semana 6 
+
+
+Se realiza acta de reunión puede ser consultada haciendo clic [aquí]() 
