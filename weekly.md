@@ -31,4 +31,4 @@ Se realiza video de reunión puede ser consultado haciendo clic [aquí](https://
 #### Semana 6 
 
 
-Se realiza video de reunión puede ser consultado haciendo clic [aquí](https://drive.google.com/file/d/12h_BZrAQ3e9Ma1YhvJn_cYoDQiy8lZbp/view?usp=sharing)
+Se realiza video de reunión puede ser consultado haciendo clic [aquí](https://drive.google.com/file/d/1uhq-rEhhx2pP2Wec463qkK87czqht3bO/view?usp=sharing)
