@@ -27,4 +27,6 @@
 
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 
+* [weekly](weekly)
+
 ### Sprint 3 
