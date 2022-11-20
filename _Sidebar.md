@@ -30,4 +30,6 @@
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 
 * [Micro-optimizaciones Lint Sprint 2](Micro-optimizaciones-Lint)
+
+* [Pruebas de desempeño](pruebas_desempeño) 
 ### Sprint 3 
