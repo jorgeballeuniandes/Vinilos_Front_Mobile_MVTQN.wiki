@@ -22,12 +22,18 @@ Xiaomi REdmi Note 10
 
 ## Pruebas de perfilamiento samsung 
 
-Para ver video dar click [aqui]()
+Aplicación optimizada: Para ver video clic [aquí](https://drive.google.com/file/d/1JCJfx6m5_zniis5bg95x3Ag8I3DxRNMK/view?usp=share_link)
+
+Aplicación sin optimización : para ver video clic [aquí](https://drive.google.com/file/d/1p5LTFGAMEVKMULGktnp3F-Vn0r2WQF4a/view?usp=share_link) 
 
 ## Pruebas de perfilamiento Xiaomi 
 
-Para ver video dar click [aqui]()
+Aplicación optimizada: Para ver video clic [aquí]()
+
+Aplicación sin optimización : para ver video clic [aquí](https://drive.google.com/file/d/1p5LTFGAMEVKMULGktnp3F-Vn0r2WQF4a/view?usp=share_link) 
 
 ## Resultados
 
-[pruebas de perfilamiento]()
+[Pruebas de perfilamiento]() 
+
+
