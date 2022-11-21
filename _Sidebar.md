@@ -34,6 +34,8 @@
 
 * [Pruebas de desempeño](pruebas_desempeño) 
 
+* [Resultado Pruebas E2E](Resultado-Pruebas-Interación-2)
+
 * [Velocidad del equipo](retrospectiva_sprint_1)
 
 ### Sprint 3 
