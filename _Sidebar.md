@@ -34,6 +34,6 @@
 
 * [Pruebas de desempeño](pruebas_desempeño) 
 
-* [Velocidad del equipo](velocidad_del_equipo)
+* [Velocidad del equipo](retrospectiva_sprint_1)
 
 ### Sprint 3 
