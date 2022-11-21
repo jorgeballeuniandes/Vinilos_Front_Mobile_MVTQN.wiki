@@ -19,3 +19,13 @@ A continuación  la retrospectiva del sprint 1:
 
 * se mostraran avances de las tareas en las reuniones semanales 
 
+
+#  Burndown chart Sprint 1: 
+
+El equipo estimó 10 puntos de HU para realizar en dos semanas, en el siguiente gráfico podemos observar el avance por punto de historias de usuario. 
+
+aunque todas las historias de usuario se completaron, se consumió  mas tiempo de lo esperado debido a ninguno en el equipo tenia experiencia en desarrollo de aplicaciones móviles. 
+
+![image](https://user-images.githubusercontent.com/98784975/202952534-e0ee4394-6308-4087-9368-7a5699460b3a.png)
+
+
