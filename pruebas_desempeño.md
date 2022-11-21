@@ -6,16 +6,16 @@ Samsung Galaxy A03
 
 * Android version 11 
 
-* CPU 
+* CPU 1,8GHZ
 
-* Ram ocho núcleos 2.20GHz
+* Ram  2G
 
 
 Xiaomi REdmi Note 10 
 
 * Android Version 11 
 
-* CPU Version 11
+* CPU ocho núcleos 2.20GHz
 
 * Ram 4G 
 
@@ -23,9 +23,9 @@ Samsung Galaxy A13
 
 * Android version 12 
 
-* CPU 
+* CPU 2HGz
 
-* Ram ocho núcleos 2.20GHz
+* Ram 4G
 
 
 ## Pruebas de perfilamiento samsung A3
@@ -36,15 +36,15 @@ Aplicación sin optimización : para ver video clic [aquí](https://drive.google
 
 ## Pruebas de perfilamiento Xiaomi 
 
-Aplicación optimizada: Para ver video clic [aquí]()
+Aplicación optimizada: Para ver video clic [aquí](https://drive.google.com/file/d/1LAmnShtpZevM357nNfeF74Fpfx8ZLtzS/view?usp=share_link)
 
 Aplicación sin optimización : para ver video clic [aquí](https://drive.google.com/file/d/1p5LTFGAMEVKMULGktnp3F-Vn0r2WQF4a/view?usp=share_link) 
 
 ## Pruebas de perfilamiento samsung galaxy A13
 
-Aplicación optimizada: Para ver video clic [aquí]()
+Aplicación optimizada: Para ver video clic [aquí](https://drive.google.com/file/d/1VN-eXvstFh---p0Zu6x7ctaqlhFm5Wzv/view?usp=share_link)
 
-Aplicación sin optimización : para ver video clic [aquí]() 
+Aplicación sin optimización : para ver video clic [aquí](https://drive.google.com/file/d/1vF7YwlvtD0eT5Hsf26MLtEFIkehgt04F/view?usp=share_link) 
 
 ## Resultados
 
