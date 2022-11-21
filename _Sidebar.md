@@ -33,4 +33,7 @@
 * [Micro-optimizaciones Lint Sprint 2](Micro-optimizaciones-Lint)
 
 * [Pruebas de desempeño](pruebas_desempeño) 
+
+* [Velocidad del equipo](velocidad_del_equipo)
+
 ### Sprint 3 
