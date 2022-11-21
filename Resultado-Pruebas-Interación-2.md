@@ -1,0 +1,1 @@
+El documento de resultado de pruebas de la iteración 2 puedes ser encontrado en este [link](https://docs.google.com/document/d/1KGsg6HvHgqQc12t-kEQt5cdqB8moNJNt/edit?usp=sharing&ouid=100699226359371357418&rtpof=true&sd=true)
