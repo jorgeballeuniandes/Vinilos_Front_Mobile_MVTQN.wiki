@@ -38,4 +38,9 @@
 
 * [Velocidad del equipo](retrospectiva_sprint_1)
 
+* [Diseño-Arquitectónico-del-Sistema](Diseño-Arquitectónico-del-Sistema)
+
+* [Estrategia-de-Pruebas](Estrategia-de-Pruebas)
+
+
 ### Sprint 3 
