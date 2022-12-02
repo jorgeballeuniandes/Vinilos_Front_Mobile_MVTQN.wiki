@@ -38,3 +38,5 @@ Se realiza video de reunión puede ser consultado haciendo clic [aquí](https://
 #### Semana 7
 
 Se realiza acta de reunión puede ser consultada haciendo clic [aquí](https://docs.google.com/document/d/1_dXBCZjQ51LrBAc7PnWGaazdIcZpqmO7/edit?usp=sharing&ouid=100699226359371357418&rtpof=true&sd=true)
+
+Se realiza video de reuni'on puede ser consultado haciendo clic [aquí](https://drive.google.com/file/d/1WFPqP5Ap2VDiDZFgLjLfMFU6VgA79jU2/view?usp=sharing)
