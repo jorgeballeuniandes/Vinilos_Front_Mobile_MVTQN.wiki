@@ -1,0 +1,1 @@
+El documento con el resultao de las pruebas de la iteración 3 se puede encontrar [aquí](https://docs.google.com/document/d/1-8rr9oAwnEkyjPBPBMQt2fVOu9zhdOEP/edit?usp=sharing&ouid=100699226359371357418&rtpof=true&sd=true)
