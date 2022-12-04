@@ -51,6 +51,8 @@
 
 * [Velocidad del equipo](retrospectiva_sprint_2)
 
+* [Pruebas de desempeño](pruebas_desempeño_2)
+
 * [Diseño-Arquitectónico-del-Sistema](Diseño-Arquitectónico-del-Sistema)
 
 * [Estrategia-de-Pruebas](Estrategia-de-Pruebas)
