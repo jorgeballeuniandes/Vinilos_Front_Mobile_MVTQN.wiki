@@ -46,3 +46,9 @@
 ### Sprint 3 
 
 * [weekly](weekly)
+
+* [Velocidad del equipo](retrospectiva_sprint_1)
+
+* [Diseño-Arquitectónico-del-Sistema](Diseño-Arquitectónico-del-Sistema)
+
+* [Estrategia-de-Pruebas](Estrategia-de-Pruebas)
