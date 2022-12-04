@@ -45,9 +45,11 @@
 
 ### Sprint 3 
 
+* [Retrospectiva Spint 2](retrospectiva_sprint_2) 
+
 * [weekly](weekly)
 
-* [Velocidad del equipo](retrospectiva_sprint_1)
+* [Velocidad del equipo](retrospectiva_sprint_2)
 
 * [Diseño-Arquitectónico-del-Sistema](Diseño-Arquitectónico-del-Sistema)
 
