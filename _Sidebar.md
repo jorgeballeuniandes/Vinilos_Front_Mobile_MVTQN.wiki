@@ -56,3 +56,5 @@
 * [Diseño-Arquitectónico-del-Sistema](Diseño-Arquitectónico-del-Sistema)
 
 * [Estrategia-de-Pruebas](Estrategia-de-Pruebas)
+
+* [Resultado Pruebas E2E](Resultado-de-Pruebas-Iteración-3)
