@@ -1,0 +1,1 @@
+[En este link se encuentra el documento con el resultado de las pruebas de revisión de Accesibilidad](https://docs.google.com/document/d/1RFwdTbQD8n86shMMDErfKw-LyIaoy1oUgUEdu-g3TNI/edit?usp=sharing)
