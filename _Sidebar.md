@@ -58,3 +58,6 @@
 * [Estrategia-de-Pruebas](Estrategia-de-Pruebas)
 
 * [Resultado Pruebas E2E](Resultado-de-Pruebas-Iteración-3)
+
+* [Resultado Revisión de Accesibilidad](Revisión-de-Accesibilidad)
+
